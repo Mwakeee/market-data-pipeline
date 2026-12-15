@@ -55,7 +55,7 @@ We do not move on to the next phase until the exit criteria of the current one a
 
 ### Phase 0 — Setup (W1)
 
-- [ ] Create the `market-data-pipeline` repo (public) with a temporary README, a Python `.gitignore` and a `.env.example`
+- [x] Create the `market-data-pipeline` repo (public) with a temporary README, a Python `.gitignore` and a `.env.example`
 - [ ] Install Docker Desktop and run PostgreSQL with a minimal `docker-compose.yml`
 - [ ] Connect to Postgres with DBeaver and create the `raw`, `staging` and `marts` schemas
 - [ ] Create a Python virtual environment and a `requirements.txt`
