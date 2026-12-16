@@ -56,10 +56,10 @@ We do not move on to the next phase until the exit criteria of the current one a
 ### Phase 0 — Setup (W1)
 
 - [x] Create the `market-data-pipeline` repo (public) with a temporary README, a Python `.gitignore` and a `.env.example`
-- [ ] Install Docker Desktop and run PostgreSQL with a minimal `docker-compose.yml`
-- [ ] Connect to Postgres with DBeaver and create the `raw`, `staging` and `marts` schemas
-- [ ] Create a Python virtual environment and a `requirements.txt`
-- [ ] Create the `notes/` folder (`journal.md`, `sql.md`, `erreurs-rencontrees.md`)
+- [x] Install Docker Desktop and run PostgreSQL with a minimal `docker-compose.yml`
+- [x] Connect to Postgres with DBeaver and create the `raw`, `staging` and `marts` schemas
+- [x] Create a Python virtual environment and a `requirements.txt`
+- [x] Create the `notes/` folder (`journal.md`, `sql.md`, `erreurs-rencontrees.md`)
 
 **Exit criteria:** `docker compose up` starts Postgres, I can connect to it, and no secret is in Git.
 

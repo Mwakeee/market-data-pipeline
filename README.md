@@ -19,7 +19,7 @@ Python · PostgreSQL · dbt · Airflow · Docker · GitHub Actions · Power BI
 
 The phases are detailed in [ROADMAP.md](ROADMAP.md).
 
-- [ ] Phase 0: setup (repo, Docker, PostgreSQL)
+- [x] Phase 0: setup (repo, Docker, PostgreSQL)
 - [ ] Phase 1: SQL
 - [ ] Phase 2: Python ingestion
 - [ ] Phase 3: dbt modeling
