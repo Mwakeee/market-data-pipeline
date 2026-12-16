@@ -1,0 +1,17 @@
+# Python dependencies for the ingestion scripts (Phases 1-2).
+# Install: pip install -r requirements.txt (inside the .venv)
+# Versions are pinned so the project installs the same way on any machine.
+
+# Data handling and Parquet files
+pandas==3.1.2
+pyarrow==26.0.1
+
+# API calls (prices, ECB exchange rates)
+requests==2.34.2
+
+# Configuration: .env secrets and config/tickers.yml
+python-dotenv==1.2.4
+PyYAML==6.0.5
+
+# PostgreSQL driver
+psycopg[binary]==3.3.10
